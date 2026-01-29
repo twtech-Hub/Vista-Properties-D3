@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Spaces | Vista Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vista: { 
+                            black: '#0a0a0a', 
+                            dark: '#111111', 
+                            gold: '#d4af37', 
+                            goldhover: '#b59326',
+                            gray: '#2a2a2a',
+                            text: '#e5e5e5'
+                        }
+                    },
+                    fontFamily: { 
+                        serif: ['"Cinzel"', 'serif'], 
+                        sans: ['"Lato"', 'sans-serif'] 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #111; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d4af37; }
+    </style>
+</head>
+<body class="bg-vista-black text-vista-text antialiased selection:bg-vista-gold selection:text-black">
+
+    <nav class="sticky top-0 z-40 bg-vista-black/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-[1600px] mx-auto px-8 h-24 flex justify-between items-center">
+            <a href="index.html" class="flex flex-col items-center group">
+                <span class="font-serif text-3xl text-white tracking-[0.2em] group-hover:text-vista-gold transition duration-500">VISTA</span>
+                <span class="text-[8px] uppercase tracking-[0.6em] text-vista-gold">Properties</span>
+            </a>
+            <ul class="hidden xl:flex items-center gap-10 text-xs font-bold uppercase tracking-widest">
+                <li><a href="index.html" class="hover:text-vista-gold transition">Home</a></li>
+                <li><a href="collection.html" class="hover:text-vista-gold transition">Collection</a></li>
+                <li><a href="penthouse.html" class="hover:text-vista-gold transition">Penthouses</a></li>
+                <li><a href="commercial.html" class="text-vista-gold">Commercial</a></li>
+                <li><a href="land.html" class="hover:text-vista-gold transition">Land</a></li>
+                <li><a href="advisory.html" class="hover:text-vista-gold transition">Advisory</a></li>
+                <li><a href="contact.html" class="hover:text-vista-gold transition">Concierge</a></li>
+            </ul>
+            <div class="flex items-center gap-6">
+                <a href="#" class="hidden md:block text-sm hover:text-vista-gold transition">+880 1711-000000</a>
+                <a href="contact.html" class="border border-white/30 px-6 py-3 text-xs font-bold uppercase tracking-widest hover:border-vista-gold hover:text-vista-gold transition">Book Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-[80vh] flex items-center justify-center bg-vista-dark overflow-hidden">
+        <div class="absolute inset-0 bg-black/50 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000" class="absolute inset-0 w-full h-full object-cover animate-[scale_20s_linear_infinite]">
+        
+        <div class="relative z-20 text-center max-w-4xl px-6">
+            <span class="text-vista-gold text-xs font-bold uppercase tracking-[0.4em] mb-4 block">Corporate Excellence</span>
+            <h1 class="font-serif text-5xl md:text-7xl text-white mb-8">Architects of <br>Ambition</h1>
+            <p class="text-gray-300 text-lg font-light mb-10">Grade A commercial spaces for global enterprises. Located in the heart of Dhaka's financial corridors.</p>
+            <a href="#listings" class="inline-flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-white hover:text-vista-gold transition">
+                View Inventory <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+    </header>
+
+    <section class="py-32 px-6 bg-vista-black border-b border-white/5">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="font-serif text-4xl text-white mb-8 leading-tight">Defined by <br> Performance</h2>
+                <p class="text-gray-400 leading-loose mb-8 font-light">A Vista Commercial property is engineered for productivity. We prioritize LEED Gold Certification, advanced HVAC filtration systems, and robust IT infrastructure to ensure your business operates without interruption.</p>
+                
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <i class="fa-solid fa-leaf text-vista-gold text-2xl mb-4"></i>
+                        <h4 class="font-serif text-white text-lg">Eco-Efficient</h4>
+                        <p class="text-gray-500 text-xs mt-2">Sustainable Design</p>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-wifi text-vista-gold text-2xl mb-4"></i>
+                        <h4 class="font-serif text-white text-lg">Smart Core</h4>
+                        <p class="text-gray-500 text-xs mt-2">Fiber Optic Backbone</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-[500px] bg-vista-gray w-full group overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition duration-700 grayscale group-hover:grayscale-0">
+                <div class="absolute bottom-8 right-8 border border-white/20 p-6 backdrop-blur-md">
+                    <p class="text-vista-gold text-3xl font-serif">100%</p>
+                    <p class="text-white text-xs uppercase tracking-widest">Power Backup</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="listings" class="py-24 px-6 bg-vista-dark">
+        <div class="max-w-[1600px] mx-auto mb-16 flex justify-between items-end">
+            <div>
+                <span class="text-vista-gold text-xs font-bold uppercase tracking-widest">Current Availability</span>
+                <h2 class="font-serif text-4xl text-white mt-2">Prime Workspaces</h2>
+            </div>
+            <div class="hidden md:block">
+                <a href="contact.html" class="text-white text-xs font-bold uppercase tracking-widest border-b border-white pb-1 hover:text-vista-gold hover:border-vista-gold transition">Download Floor Plans</a>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="group cursor-pointer">
+                <div class="relative h-[400px] overflow-hidden mb-6">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    <div class="absolute top-6 left-6 z-20 bg-vista-gold text-black px-4 py-2 text-[10px] font-bold uppercase tracking-widest">Ready Floor</div>
+                </div>
+                <h3 class="font-serif text-2xl text-white group-hover:text-vista-gold transition">Gulshan Avenue Tower</h3>
+                <p class="text-gray-500 text-xs uppercase tracking-widest mt-2 mb-4">Level 12 • 4,500 Sq Ft • Lake View</p>
+                <div class="flex gap-4 text-gray-400 text-sm border-t border-white/10 pt-4">
+                    <span><i class="fa-solid fa-car mr-2"></i>3 Parking</span>
+                    <span><i class="fa-solid fa-server mr-2"></i>Server Room</span>
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative h-[400px] overflow-hidden mb-6">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    <div class="absolute top-6 left-6 z-20 bg-vista-dark border border-white/20 text-white px-4 py-2 text-[10px] font-bold uppercase tracking-widest">Pre-Lease</div>
+                </div>
+                <h3 class="font-serif text-2xl text-white group-hover:text-vista-gold transition">Tejgaon Link Road</h3>
+                <p class="text-gray-500 text-xs uppercase tracking-widest mt-2 mb-4">Entire Building • 25,000 Sq Ft</p>
+                <div class="flex gap-4 text-gray-400 text-sm border-t border-white/10 pt-4">
+                    <span><i class="fa-solid fa-building mr-2"></i>G+14</span>
+                    <span><i class="fa-solid fa-helicopter mr-2"></i>Helipad</span>
+                </div>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative h-[400px] overflow-hidden mb-6">
+                    <div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-700">
+                    <div class="absolute top-6 left-6 z-20 bg-vista-gold text-black px-4 py-2 text-[10px] font-bold uppercase tracking-widest">Banani</div>
+                </div>
+                <h3 class="font-serif text-2xl text-white group-hover:text-vista-gold transition">Kamal Ataturk Avenue</h3>
+                <p class="text-gray-500 text-xs uppercase tracking-widest mt-2 mb-4">Level 5 & 6 • 3,200 Sq Ft Each</p>
+                <div class="flex gap-4 text-gray-400 text-sm border-t border-white/10 pt-4">
+                    <span><i class="fa-solid fa-location-dot mr-2"></i>Prime Spot</span>
+                    <span><i class="fa-solid fa-elevator mr-2"></i>3 Lifts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 bg-vista-black">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div class="order-2 lg:order-1 relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 border-t border-l border-vista-gold"></div>
+                <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=800" class="w-full shadow-2xl opacity-80 hover:opacity-100 transition duration-700">
+            </div>
+            <div class="order-1 lg:order-2">
+                <span class="text-vista-gold text-xs font-bold uppercase tracking-widest">Luxury Retail</span>
+                <h2 class="font-serif text-4xl text-white mt-4 mb-6">Flagship Showrooms</h2>
+                <p class="text-gray-400 leading-loose mb-8 font-light">High-visibility ground floor spaces available in Gulshan 1 and Banani 11. Designed for international fashion houses, automobile showrooms, and fine dining establishments.</p>
+                <ul class="space-y-4 text-gray-300 text-sm">
+                    <li class="flex items-center gap-4"><span class="w-2 h-2 bg-vista-gold rounded-full"></span> Double-Height Frontage</li>
+                    <li class="flex items-center gap-4"><span class="w-2 h-2 bg-vista-gold rounded-full"></span> Valet Parking Zone</li>
+                    <li class="flex items-center gap-4"><span class="w-2 h-2 bg-vista-gold rounded-full"></span> 24/7 Surveillance</li>
+                </ul>
+                <a href="contact.html" class="inline-block mt-10 border border-white px-8 py-3 text-xs font-bold uppercase tracking-widest text-white hover:bg-white hover:text-black transition">Inquire Availability</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 border-y border-white/5 bg-vista-dark">
+        <div class="max-w-[1400px] mx-auto text-center">
+            <p class="text-gray-600 text-xs font-bold uppercase tracking-widest mb-10">Trusted By Industry Leaders</p>
+            <div class="flex flex-wrap justify-center gap-16 md:gap-24 opacity-30 grayscale hover:grayscale-0 hover:opacity-60 transition duration-700">
+                <span class="text-3xl font-serif text-white">STANDARD CHARTERED</span>
+                <span class="text-3xl font-serif text-white">CHEVRON</span>
+                <span class="text-3xl font-serif text-white">UNILEVER</span>
+                <span class="text-3xl font-serif text-white">SAMSUNG</span>
+                <span class="text-3xl font-serif text-white">GP</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6">
+        <div class="max-w-[1200px] mx-auto text-center mb-20">
+            <h2 class="font-serif text-4xl text-white">Corporate Amenities</h2>
+        </div>
+        
+        <div class="max-w-[1400px] mx-auto grid md:grid-cols-4 gap-4">
+            <div class="group bg-vista-gray/20 p-8 hover:bg-vista-gold transition duration-500 cursor-default">
+                <i class="fa-solid fa-users text-3xl text-gray-400 group-hover:text-black mb-6 transition"></i>
+                <h4 class="font-serif text-white group-hover:text-black text-xl mb-2">Conference Halls</h4>
+                <p class="text-gray-500 group-hover:text-black/70 text-xs">Acoustically treated spaces for board meetings.</p>
+            </div>
+            <div class="group bg-vista-gray/20 p-8 hover:bg-vista-gold transition duration-500 cursor-default">
+                <i class="fa-solid fa-mug-hot text-3xl text-gray-400 group-hover:text-black mb-6 transition"></i>
+                <h4 class="font-serif text-white group-hover:text-black text-xl mb-2">Executive Lounge</h4>
+                <p class="text-gray-500 group-hover:text-black/70 text-xs">Private cafeteria and coffee zones.</p>
+            </div>
+            <div class="group bg-vista-gray/20 p-8 hover:bg-vista-gold transition duration-500 cursor-default">
+                <i class="fa-solid fa-fingerprint text-3xl text-gray-400 group-hover:text-black mb-6 transition"></i>
+                <h4 class="font-serif text-white group-hover:text-black text-xl mb-2">Access Control</h4>
+                <p class="text-gray-500 group-hover:text-black/70 text-xs">Biometric entry and visitor management.</p>
+            </div>
+            <div class="group bg-vista-gray/20 p-8 hover:bg-vista-gold transition duration-500 cursor-default">
+                <i class="fa-solid fa-fire-extinguisher text-3xl text-gray-400 group-hover:text-black mb-6 transition"></i>
+                <h4 class="font-serif text-white group-hover:text-black text-xl mb-2">Fire Safety</h4>
+                <p class="text-gray-500 group-hover:text-black/70 text-xs">NFPA compliant sprinkler systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 bg-vista-dark relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-vista-gold/5 to-transparent"></div>
+        
+        <div class="max-w-[1200px] mx-auto relative z-10 grid md:grid-cols-2 gap-16">
+            <div>
+                <span class="text-vista-gold text-xs font-bold uppercase tracking-widest">ROI Focused</span>
+                <h2 class="font-serif text-4xl text-white mt-4 mb-6">Commercial Real Estate as an Asset Class</h2>
+                <p class="text-gray-400 leading-loose mb-8">Investing in Grade-A commercial space in Dhaka offers higher rental yields (6-8%) compared to residential properties. Secure long-term leases with multinational tenants.</p>
+                <div class="flex gap-12">
+                    <div>
+                        <p class="text-3xl text-white font-serif">8%</p>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest mt-1">Avg. Yield</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl text-white font-serif">5 Yr</p>
+                        <p class="text-xs text-gray-500 uppercase tracking-widest mt-1">Lock-in Period</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-black/40 p-10 border border-white/10 backdrop-blur-sm">
+                <h3 class="font-serif text-2xl text-white mb-6">Request Investment Deck</h3>
+                <form class="space-y-6">
+                    <input type="text" placeholder="Full Name" class="w-full bg-transparent border-b border-gray-700 p-3 text-white focus:border-vista-gold focus:outline-none transition">
+                    <input type="email" placeholder="Corporate Email" class="w-full bg-transparent border-b border-gray-700 p-3 text-white focus:border-vista-gold focus:outline-none transition">
+                    <button class="w-full bg-vista-gold text-black py-4 font-bold uppercase tracking-widest text-xs hover:bg-white transition">Download Report</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="h-[500px] bg-vista-gray relative group cursor-pointer">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.700345091516!2d90.4798226!3d23.7946979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c8c4c322649b%3A0x6b0432243d47d4e4!2sPurbachal%20New%20Town%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1689654123456!5m2!1sen!2sbd" width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(90%);" allowfullscreen="" loading="lazy"></iframe>
+        <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition"></div>
+        <div class="absolute bottom-10 left-10 bg-black/80 backdrop-blur px-8 py-6 border-l-4 border-vista-gold">
+            <h3 class="text-white font-serif text-xl">The New Business District</h3>
+            <p class="text-gray-400 text-xs mt-2">Explore opportunities in Tejgaon Industrial Area.</p>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-vista-black">
+        <div class="max-w-[800px] mx-auto">
+            <h2 class="font-serif text-3xl text-white text-center mb-12">Leasing Inquiries</h2>
+            
+            <div class="space-y-4">
+                <details class="group border border-white/10 bg-vista-dark p-6 cursor-pointer open:border-vista-gold/50 transition">
+                    <summary class="flex justify-between items-center font-serif text-white">What is the minimum lease term?</summary>
+                    <p class="text-gray-400 text-sm mt-4 leading-relaxed">For commercial spaces, the standard minimum lease term is 3 years, with a lock-in period of 1 year.</p>
+                </details>
+                <details class="group border border-white/10 bg-vista-dark p-6 cursor-pointer open:border-vista-gold/50 transition">
+                    <summary class="flex justify-between items-center font-serif text-white">Do you provide fit-out services?</summary>
+                    <p class="text-gray-400 text-sm mt-4 leading-relaxed">Yes, we offer "Warm Shell" (basic flooring/ceiling) or fully furnished "Plug & Play" options via our Advisory team.</p>
+                </details>
+                <details class="group border border-white/10 bg-vista-dark p-6 cursor-pointer open:border-vista-gold/50 transition">
+                    <summary class="flex justify-between items-center font-serif text-white">Is VAT included in the rent?</summary>
+                    <p class="text-gray-400 text-sm mt-4 leading-relaxed">No, 15% VAT and 5% AIT (Tax) are usually applicable on top of the base rent as per Bangladesh government regulations.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 bg-vista-gold text-black text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
+        <div class="relative z-10 max-w-2xl mx-auto">
+            <h2 class="font-serif text-4xl mb-6">Find Your Headquarters</h2>
+            <p class="mb-10 font-medium text-black/80">Schedule a site tour with our Commercial Leasing Head.</p>
+            <div class="flex justify-center gap-6">
+                <a href="contact.html" class="bg-black text-white px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Contact Leasing</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-10 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-16">
+            <div>
+                <span class="font-serif text-2xl tracking-[0.2em] block mb-6">VISTA</span>
+                <p class="text-gray-500 text-xs leading-loose">
+                    Redefining luxury real estate in Bangladesh. We connect exceptional people with exceptional properties.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Collection</h4>
+                <ul class="space-y-4 text-xs text-gray-400 uppercase tracking-widest">
+                    <li><a href="collection.html" class="hover:text-white transition">Buy Apartment</a></li>
+                    <li><a href="penthouse.html" class="hover:text-white transition">Buy Penthouse</a></li>
+                    <li><a href="commercial.html" class="text-white transition">Office Space</a></li>
+                    <li><a href="land.html" class="hover:text-white transition">Land Plots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Company</h4>
+                <ul class="space-y-4 text-xs text-gray-400 uppercase tracking-widest">
+                    <li><a href="advisory.html" class="hover:text-white transition">Our Story</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Careers</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Press & Media</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Concierge</h4>
+                <p class="text-gray-400 text-xs mb-2">Gulshan Avenue, Dhaka 1212</p>
+                <p class="text-white text-lg font-serif mb-2">+880 1711 000 000</p>
+                <p class="text-gray-500 text-xs">info@vistabd.com</p>
+            </div>
+        </div>
+        <div class="max-w-[1400px] mx-auto px-6 mt-20 pt-8 border-t border-white/5 flex justify-between items-center text-[10px] text-gray-600 uppercase tracking-widest">
+            <p>&copy; 2026 Vista Properties. All rights reserved.</p>
+            <p>Designed for Excellence.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

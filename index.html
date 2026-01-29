@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista Luxury Real Estate | Dhaka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vista: { 
+                            black: '#0a0a0a', 
+                            dark: '#111111', 
+                            gold: '#d4af37', 
+                            goldhover: '#b59326',
+                            gray: '#2a2a2a',
+                            text: '#e5e5e5'
+                        }
+                    },
+                    fontFamily: { 
+                        serif: ['"Cinzel"', 'serif'], 
+                        sans: ['"Lato"', 'sans-serif'] 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for Luxury Feel */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #111; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d4af37; }
+        
+        .text-glow { text-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+        .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
+    </style>
+</head>
+<body class="bg-vista-black text-vista-text antialiased selection:bg-vista-gold selection:text-black">
+
+    <div class="bg-vista-gold text-black text-xs font-bold py-3 tracking-widest uppercase text-center relative z-50">
+        <span class="animate-pulse">Exclusive: Pre-Launch of "The Skylark" in Gulshan 2. <a href="contact.html" class="underline decoration-black decoration-2">Inquire Now</a></span>
+    </div>
+
+    <nav class="sticky top-0 z-40 bg-vista-black/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-[1600px] mx-auto px-8 h-24 flex justify-between items-center">
+            <a href="index.html" class="flex flex-col items-center group">
+                <span class="font-serif text-3xl text-white tracking-[0.2em] group-hover:text-vista-gold transition duration-500">VISTA</span>
+                <span class="text-[8px] uppercase tracking-[0.6em] text-vista-gold">Properties</span>
+            </a>
+
+            <ul class="hidden xl:flex items-center gap-10 text-xs font-bold uppercase tracking-widest">
+                <li><a href="index.html" class="text-vista-gold">Home</a></li>
+                <li><a href="collection.html" class="hover:text-vista-gold transition relative group">Collection<span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-vista-gold transition-all duration-300 group-hover:w-full"></span></a></li>
+                <li><a href="penthouse.html" class="hover:text-vista-gold transition relative group">Penthouses<span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-vista-gold transition-all duration-300 group-hover:w-full"></span></a></li>
+                <li><a href="commercial.html" class="hover:text-vista-gold transition relative group">Commercial<span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-vista-gold transition-all duration-300 group-hover:w-full"></span></a></li>
+                <li><a href="land.html" class="hover:text-vista-gold transition relative group">Land<span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-vista-gold transition-all duration-300 group-hover:w-full"></span></a></li>
+                <li><a href="advisory.html" class="hover:text-vista-gold transition relative group">Advisory<span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-vista-gold transition-all duration-300 group-hover:w-full"></span></a></li>
+                <li><a href="contact.html" class="hover:text-vista-gold transition relative group">Concierge<span class="absolute -bottom-2 left-0 w-0 h-0.5 bg-vista-gold transition-all duration-300 group-hover:w-full"></span></a></li>
+            </ul>
+
+            <div class="flex items-center gap-6">
+                <a href="#" class="hidden md:block text-sm hover:text-vista-gold transition">+880 1711-000000</a>
+                <a href="contact.html" class="border border-white/30 px-6 py-3 text-xs font-bold uppercase tracking-widest hover:border-vista-gold hover:text-vista-gold transition">Book Viewing</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen w-full overflow-hidden">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+            </video>
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2000" class="absolute inset-0 w-full h-full object-cover animate-[ping_30s_linear_infinite_reverse] scale-110">
+        
+        <div class="relative z-20 h-full flex flex-col justify-center items-center text-center px-6">
+            <p class="text-vista-gold uppercase tracking-[0.4em] text-sm mb-6 animate-fade-in-up">Dhaka's Most Coveted Address</p>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-9xl text-white mb-8 text-glow">Live Without Limits</h1>
+            <div class="flex flex-col md:flex-row gap-6 mt-8">
+                <a href="collection.html" class="bg-vista-gold text-black px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-white transition duration-500">Explore Collection</a>
+                <a href="contact.html" class="border border-white text-white px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition duration-500">Private Consultation</a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+            <i class="fa-solid fa-chevron-down text-white/50 text-2xl"></i>
+        </div>
+    </header>
+
+    <div class="relative z-30 -mt-20 max-w-[1200px] mx-auto px-6">
+        <div class="bg-vista-dark border border-white/10 p-8 shadow-2xl backdrop-blur-xl">
+            <form class="grid grid-cols-1 md:grid-cols-4 gap-6 items-end">
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-3">Location</label>
+                    <select class="w-full bg-transparent border-b border-gray-600 text-white pb-2 focus:border-vista-gold focus:outline-none transition">
+                        <option class="bg-vista-black">Gulshan Avenue</option>
+                        <option class="bg-vista-black">Baridhara Diplomatic</option>
+                        <option class="bg-vista-black">Banani DOHS</option>
+                        <option class="bg-vista-black">Bashundhara R/A</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-3">Property Type</label>
+                    <select class="w-full bg-transparent border-b border-gray-600 text-white pb-2 focus:border-vista-gold focus:outline-none transition">
+                        <option class="bg-vista-black">Luxury Apartment</option>
+                        <option class="bg-vista-black">Sky Villa / Penthouse</option>
+                        <option class="bg-vista-black">Commercial Tower</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-500 mb-3">Budget Range</label>
+                    <select class="w-full bg-transparent border-b border-gray-600 text-white pb-2 focus:border-vista-gold focus:outline-none transition">
+                        <option class="bg-vista-black">5 Crore - 10 Crore</option>
+                        <option class="bg-vista-black">10 Crore - 20 Crore</option>
+                        <option class="bg-vista-black">20 Crore + (Ultra Lux)</option>
+                    </select>
+                </div>
+                <button class="bg-white text-black py-4 font-bold uppercase tracking-widest text-xs hover:bg-vista-gold transition duration-300">
+                    Search Properties
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <section class="py-32 px-6">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-20 items-center">
+            <div>
+                <span class="text-vista-gold font-serif italic text-xl mb-4 block">The Art of Living</span>
+                <h2 class="font-serif text-4xl md:text-5xl text-white mb-8 leading-tight">Curating Dhaka's <br>Finest Real Estate.</h2>
+                <p class="text-gray-400 leading-loose mb-8 font-light text-lg">We deal exclusively in properties that offer more than just shelter. From earthquake-resistant structures in Gulshan to lake-view sanctuaries in Baridhara, every Vista property is a verified asset.</p>
+                <div class="grid grid-cols-2 gap-12 border-t border-white/10 pt-8">
+                    <div>
+                        <h4 class="font-serif text-3xl text-white mb-2">120+</h4>
+                        <p class="text-xs uppercase tracking-widest text-gray-500">Luxury Handover</p>
+                    </div>
+                    <div>
+                        <h4 class="font-serif text-3xl text-white mb-2">$50M+</h4>
+                        <p class="text-xs uppercase tracking-widest text-gray-500">Value Sold (2025)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-4 border border-vista-gold/30 rounded-full animate-[spin_10s_linear_infinite]"></div>
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=800" class="w-full h-[600px] object-cover grayscale group-hover:grayscale-0 transition duration-1000">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-vista-dark border-t border-white/5 overflow-hidden">
+        <div class="px-6 mb-12 flex justify-between items-end max-w-[1600px] mx-auto">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-gray-500">Curated For You</span>
+                <h2 class="font-serif text-4xl text-white mt-2">Signature Residences</h2>
+            </div>
+            <div class="flex gap-4">
+                <button class="w-12 h-12 border border-white/20 rounded-full flex items-center justify-center text-white hover:bg-vista-gold hover:border-vista-gold hover:text-black transition"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="w-12 h-12 border border-white/20 rounded-full flex items-center justify-center text-white hover:bg-vista-gold hover:border-vista-gold hover:text-black transition"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <div class="flex gap-8 px-6 overflow-x-auto pb-12 snap-x max-w-[1600px] mx-auto scrollbar-hide">
+            <div class="min-w-[350px] md:min-w-[450px] snap-center group cursor-pointer relative">
+                <div class="h-[600px] overflow-hidden relative">
+                    <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-1000">
+                    <div class="absolute top-6 right-6 z-20 bg-vista-black/80 backdrop-blur text-white px-4 py-2 text-xs font-bold uppercase tracking-widest border border-white/10">BDT 12.5 Cr</div>
+                </div>
+                <div class="mt-6">
+                    <p class="text-vista-gold text-xs uppercase tracking-widest mb-2">Gulshan 2 (North)</p>
+                    <h3 class="font-serif text-2xl text-white mb-2">The Imperial Suite</h3>
+                    <p class="text-gray-500 text-sm">4200 Sq Ft • 4 Beds • Lake View</p>
+                </div>
+            </div>
+
+            <div class="min-w-[350px] md:min-w-[450px] snap-center group cursor-pointer relative">
+                <div class="h-[600px] overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1600596542815-2a4d9f799054?q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-1000">
+                    <div class="absolute top-6 right-6 z-20 bg-vista-gold text-black px-4 py-2 text-xs font-bold uppercase tracking-widest">Sold Out</div>
+                </div>
+                <div class="mt-6">
+                    <p class="text-vista-gold text-xs uppercase tracking-widest mb-2">Baridhara J Block</p>
+                    <h3 class="font-serif text-2xl text-white mb-2">Diplomatic Enclave</h3>
+                    <p class="text-gray-500 text-sm">3600 Sq Ft • 3 Beds • High Security</p>
+                </div>
+            </div>
+
+            <div class="min-w-[350px] md:min-w-[450px] snap-center group cursor-pointer relative">
+                <div class="h-[600px] overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-1000">
+                    <div class="absolute top-6 right-6 z-20 bg-vista-black/80 backdrop-blur text-white px-4 py-2 text-xs font-bold uppercase tracking-widest border border-white/10">BDT 8.2 Cr</div>
+                </div>
+                <div class="mt-6">
+                    <p class="text-vista-gold text-xs uppercase tracking-widest mb-2">Bashundhara Block I</p>
+                    <h3 class="font-serif text-2xl text-white mb-2">The Garden House</h3>
+                    <p class="text-gray-500 text-sm">5 Katha Plot • G+8 Building • Duplex Unit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6">
+        <div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-20">
+            <div>
+                <h2 class="font-serif text-4xl text-white mb-8">Bespoke Services</h2>
+                <div class="space-y-2">
+                    <div class="group border-b border-white/10 py-8 cursor-pointer hover:border-vista-gold transition duration-500">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-serif text-2xl text-gray-400 group-hover:text-white transition duration-300">01. Acquisition</h3>
+                            <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-vista-gold -rotate-45 group-hover:rotate-0 transition duration-500"></i>
+                        </div>
+                        <p class="h-0 overflow-hidden group-hover:h-auto group-hover:mt-4 text-gray-500 text-sm transition-all duration-500">
+                            We identify off-market properties in Dhaka's most exclusive zones before they hit the public portals.
+                        </p>
+                    </div>
+                    <div class="group border-b border-white/10 py-8 cursor-pointer hover:border-vista-gold transition duration-500">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-serif text-2xl text-gray-400 group-hover:text-white transition duration-300">02. Legal Due Diligence</h3>
+                            <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-vista-gold -rotate-45 group-hover:rotate-0 transition duration-500"></i>
+                        </div>
+                        <p class="h-0 overflow-hidden group-hover:h-auto group-hover:mt-4 text-gray-500 text-sm transition-all duration-500">
+                            Our in-house legal team verifies CS/RS/SA mutation records and RAJUK approvals to ensure 100% clean deeds.
+                        </p>
+                    </div>
+                    <div class="group border-b border-white/10 py-8 cursor-pointer hover:border-vista-gold transition duration-500">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-serif text-2xl text-gray-400 group-hover:text-white transition duration-300">03. Interior Concierge</h3>
+                            <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-vista-gold -rotate-45 group-hover:rotate-0 transition duration-500"></i>
+                        </div>
+                        <p class="h-0 overflow-hidden group-hover:h-auto group-hover:mt-4 text-gray-500 text-sm transition-all duration-500">
+                            Post-purchase, we connect you with Bangladesh's top interior architects to turn a concrete shell into a home.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-full min-h-[500px]">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800" class="absolute inset-0 w-full h-full object-cover grayscale opacity-50 hover:opacity-80 transition duration-700">
+            </div>
+        </div>
+    </section>
+
+    <section class="parallax py-40 px-6 relative flex items-center justify-center text-center" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000');">
+        <div class="absolute inset-0 bg-black/70"></div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <span class="text-vista-gold text-xs font-bold uppercase tracking-[0.3em]">Corporate Headquarters</span>
+            <h2 class="font-serif text-5xl md:text-6xl text-white mt-6 mb-8">Elevate Your Business</h2>
+            <p class="text-gray-300 text-lg mb-10 font-light">Grade A Commercial spaces in Tejgaon and Gulshan Avenue. LEED certified buildings with helipad access.</p>
+            <a href="commercial.html" class="inline-block border border-white/30 backdrop-blur-md px-10 py-4 text-white text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">View Offices</a>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-vista-black border-b border-white/5">
+        <div class="max-w-[1400px] mx-auto text-center">
+            <p class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-12">Authorized Platinum Partner</p>
+            <div class="flex flex-wrap justify-center gap-16 md:gap-24 opacity-30 grayscale hover:grayscale-0 hover:opacity-80 transition duration-700">
+                <span class="text-3xl font-serif text-white">SHANTA</span>
+                <span class="text-3xl font-serif text-white">NAVANA</span>
+                <span class="text-3xl font-serif text-white">CONCORD</span>
+                <span class="text-3xl font-serif text-white">ASSET</span>
+                <span class="text-3xl font-serif text-white">BTI</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-6 bg-vista-dark">
+        <div class="max-w-[1200px] mx-auto bg-gradient-to-r from-gray-900 to-black border border-white/10 p-12 md:p-20 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-vista-gold/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+            
+            <div class="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="font-serif text-3xl text-white mb-4">Invest from Abroad</h3>
+                    <p class="text-gray-400 leading-relaxed mb-8">We offer specialized Power of Attorney (POA) assistance and banking support for Non-Resident Bangladeshis (NRBs). Manage your Dhaka assets remotely.</p>
+                    <a href="contact.html" class="text-vista-gold text-xs font-bold uppercase tracking-widest border-b border-vista-gold pb-1 hover:text-white hover:border-white transition">Download Investor Guide</a>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-white/5 p-6 backdrop-blur text-center border border-white/5">
+                        <i class="fa-solid fa-landmark text-2xl text-vista-gold mb-3"></i>
+                        <p class="text-xs text-gray-300 uppercase tracking-widest">Home Loans</p>
+                    </div>
+                    <div class="bg-white/5 p-6 backdrop-blur text-center border border-white/5">
+                        <i class="fa-solid fa-file-signature text-2xl text-vista-gold mb-3"></i>
+                        <p class="text-xs text-gray-300 uppercase tracking-widest">Legal POA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="max-w-[1600px] mx-auto">
+            <div class="flex justify-between items-end mb-8">
+                <h2 class="font-serif text-2xl text-white">@VistaPropertiesBD</h2>
+                <a href="#" class="text-xs text-gray-500 hover:text-white transition">Follow Us</a>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-2">
+                <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?q=80&w=400" class="w-full h-64 object-cover hover:opacity-75 transition duration-300">
+                <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?q=80&w=400" class="w-full h-64 object-cover hover:opacity-75 transition duration-300">
+                <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=400" class="w-full h-64 object-cover hover:opacity-75 transition duration-300">
+                <img src="https://images.unsplash.com/photo-1502005229766-939cb93425f6?q=80&w=400" class="w-full h-64 object-cover hover:opacity-75 transition duration-300">
+                <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?q=80&w=400" class="w-full h-64 object-cover hover:opacity-75 transition duration-300">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-10 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-16">
+            <div>
+                <span class="font-serif text-2xl tracking-[0.2em] block mb-6">VISTA</span>
+                <p class="text-gray-500 text-xs leading-loose">
+                    Redefining luxury real estate in Bangladesh. We connect exceptional people with exceptional properties.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Collection</h4>
+                <ul class="space-y-4 text-xs text-gray-400 uppercase tracking-widest">
+                    <li><a href="collection.html" class="hover:text-white transition">Buy Apartment</a></li>
+                    <li><a href="collection.html" class="hover:text-white transition">Buy Penthouse</a></li>
+                    <li><a href="commercial.html" class="hover:text-white transition">Office Space</a></li>
+                    <li><a href="land.html" class="hover:text-white transition">Land Plots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Company</h4>
+                <ul class="space-y-4 text-xs text-gray-400 uppercase tracking-widest">
+                    <li><a href="advisory.html" class="hover:text-white transition">Our Story</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Careers</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Press & Media</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Concierge</h4>
+                <p class="text-gray-400 text-xs mb-2">Gulshan Avenue, Dhaka 1212</p>
+                <p class="text-white text-lg font-serif mb-2">+880 1711 000 000</p>
+                <p class="text-gray-500 text-xs">info@vistabd.com</p>
+                
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="w-8 h-8 border border-white/20 rounded-full flex items-center justify-center text-xs hover:bg-vista-gold hover:text-black transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-8 h-8 border border-white/20 rounded-full flex items-center justify-center text-xs hover:bg-vista-gold hover:text-black transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-[1400px] mx-auto px-6 mt-20 pt-8 border-t border-white/5 flex justify-between items-center text-[10px] text-gray-600 uppercase tracking-widest">
+            <p>&copy; 2026 Vista Properties. All rights reserved.</p>
+            <p>Designed for Excellence.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concierge Service | Vista Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vista: { 
+                            black: '#0a0a0a', 
+                            dark: '#111111', 
+                            gold: '#d4af37', 
+                            goldhover: '#b59326',
+                            gray: '#2a2a2a',
+                            text: '#e5e5e5'
+                        }
+                    },
+                    fontFamily: { 
+                        serif: ['"Cinzel"', 'serif'], 
+                        sans: ['"Lato"', 'sans-serif'] 
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #111; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d4af37; }
+        .text-glow { text-shadow: 0 0 30px rgba(212, 175, 55, 0.2); }
+    </style>
+</head>
+<body class="bg-vista-black text-vista-text antialiased selection:bg-vista-gold selection:text-black">
+
+    <nav class="sticky top-0 z-40 bg-vista-black/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-[1600px] mx-auto px-8 h-24 flex justify-between items-center">
+            <a href="index.html" class="flex flex-col items-center group">
+                <span class="font-serif text-3xl text-white tracking-[0.2em] group-hover:text-vista-gold transition duration-500">VISTA</span>
+                <span class="text-[8px] uppercase tracking-[0.6em] text-vista-gold">Properties</span>
+            </a>
+            <ul class="hidden xl:flex items-center gap-10 text-xs font-bold uppercase tracking-widest">
+                <li><a href="index.html" class="hover:text-vista-gold transition">Home</a></li>
+                <li><a href="collection.html" class="hover:text-vista-gold transition">Collection</a></li>
+                <li><a href="penthouse.html" class="hover:text-vista-gold transition">Penthouses</a></li>
+                <li><a href="commercial.html" class="hover:text-vista-gold transition">Commercial</a></li>
+                <li><a href="land.html" class="hover:text-vista-gold transition">Land</a></li>
+                <li><a href="advisory.html" class="hover:text-vista-gold transition">Advisory</a></li>
+                <li><a href="contact.html" class="text-vista-gold">Concierge</a></li>
+            </ul>
+            <div class="flex items-center gap-6">
+                <a href="#" class="hidden md:block text-sm hover:text-vista-gold transition">+880 1711-000000</a>
+                <a href="contact.html" class="border border-vista-gold text-vista-gold px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-vista-gold hover:text-black transition">Book Viewing</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-[60vh] flex items-center justify-center bg-vista-dark overflow-hidden">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <img src="https://images.unsplash.com/photo-1551524559-8af4e6624178?q=80&w=2000" class="absolute inset-0 w-full h-full object-cover">
+        
+        <div class="relative z-20 text-center px-6">
+            <span class="text-vista-gold text-xs font-bold uppercase tracking-[0.4em] mb-4 block animate-fade-in">At Your Service</span>
+            <h1 class="font-serif text-5xl md:text-7xl text-white mb-8 text-glow">The Vista Concierge</h1>
+            <p class="text-gray-200 max-w-xl mx-auto text-lg font-light">Discreet, professional, and personalized real estate assistance for the discerning few.</p>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 bg-vista-black border-b border-white/5 relative z-30 -mt-20">
+        <div class="max-w-[1200px] mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-vista-dark p-12 border border-white/10 text-center hover:border-vista-gold transition duration-500 group shadow-2xl">
+                <i class="fa-solid fa-location-dot text-3xl text-gray-500 group-hover:text-vista-gold mb-6 transition"></i>
+                <h3 class="font-serif text-white text-xl mb-4">Headquarters</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">The Glass House, Level 9<br>Gulshan Avenue, Dhaka 1212</p>
+                <a href="#map" class="inline-block mt-6 text-xs font-bold text-vista-gold border-b border-vista-gold pb-1">Get Directions</a>
+            </div>
+            <div class="bg-vista-dark p-12 border border-white/10 text-center hover:border-vista-gold transition duration-500 group shadow-2xl">
+                <i class="fa-solid fa-phone text-3xl text-gray-500 group-hover:text-vista-gold mb-6 transition"></i>
+                <h3 class="font-serif text-white text-xl mb-4">Private Line</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">+880 1711 000 000<br>+880 2 988 0000</p>
+                <p class="text-[10px] text-gray-600 mt-4 uppercase tracking-widest">Available 10 AM - 10 PM</p>
+            </div>
+            <div class="bg-vista-dark p-12 border border-white/10 text-center hover:border-vista-gold transition duration-500 group shadow-2xl">
+                <i class="fa-solid fa-envelope text-3xl text-gray-500 group-hover:text-vista-gold mb-6 transition"></i>
+                <h3 class="font-serif text-white text-xl mb-4">Digital Desk</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">info@vistabd.com<br>invest@vistabd.com</p>
+                <a href="#form" class="inline-block mt-6 text-xs font-bold text-vista-gold border-b border-vista-gold pb-1">Send Inquiry</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="map" class="h-[600px] w-full relative group">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.700345091516!2d90.4798226!3d23.7946979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c8c4c322649b%3A0x6b0432243d47d4e4!2sPurbachal%20New%20Town%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1689654123456!5m2!1sen!2sbd" width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" allowfullscreen="" loading="lazy"></iframe>
+        
+        <div class="absolute bottom-10 left-10 bg-vista-black/90 backdrop-blur p-8 border-l-4 border-vista-gold max-w-sm hidden md:block">
+            <h4 class="font-serif text-white text-xl mb-2">Valet Parking</h4>
+            <p class="text-gray-400 text-xs leading-relaxed">Please arrive at the main entrance of The Glass House. Our valet team will handle your vehicle.</p>
+        </div>
+    </section>
+
+    <section id="form" class="py-32 px-6 bg-vista-dark">
+        <div class="max-w-[1000px] mx-auto grid lg:grid-cols-12 gap-16">
+            <div class="lg:col-span-5">
+                <span class="text-vista-gold text-xs font-bold uppercase tracking-widest">Private Consultation</span>
+                <h2 class="font-serif text-4xl text-white mt-4 mb-8">Let's Discuss Your Portfolio</h2>
+                <p class="text-gray-400 leading-loose mb-8 text-sm">Whether you are looking to acquire a penthouse in Gulshan or liquidate a land asset in Purbachal, our senior advisors operate with the strictest confidentiality.</p>
+                
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4 text-gray-300 text-sm">
+                        <i class="fa-brands fa-whatsapp text-2xl text-green-500"></i>
+                        <span>WhatsApp: +880 1711 000 000</span>
+                    </div>
+                    <div class="flex items-center gap-4 text-gray-300 text-sm">
+                        <i class="fa-brands fa-telegram text-2xl text-blue-400"></i>
+                        <span>Telegram: @VistaConcierge</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7">
+                <form class="space-y-8">
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="relative">
+                            <input type="text" class="peer w-full bg-transparent border-b border-gray-700 py-2 text-white focus:outline-none focus:border-vista-gold transition placeholder-transparent" placeholder="Name" id="name">
+                            <label for="name" class="absolute left-0 -top-3.5 text-xs text-gray-500 transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-500 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-vista-gold">Full Name</label>
+                        </div>
+                        <div class="relative">
+                            <input type="text" class="peer w-full bg-transparent border-b border-gray-700 py-2 text-white focus:outline-none focus:border-vista-gold transition placeholder-transparent" placeholder="Phone" id="phone">
+                            <label for="phone" class="absolute left-0 -top-3.5 text-xs text-gray-500 transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-500 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-vista-gold">Phone Number</label>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <input type="email" class="peer w-full bg-transparent border-b border-gray-700 py-2 text-white focus:outline-none focus:border-vista-gold transition placeholder-transparent" placeholder="Email" id="email">
+                        <label for="email" class="absolute left-0 -top-3.5 text-xs text-gray-500 transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-500 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-vista-gold">Email Address</label>
+                    </div>
+
+                    <div class="relative">
+                        <select class="w-full bg-transparent border-b border-gray-700 py-2 text-gray-400 focus:outline-none focus:border-vista-gold transition">
+                            <option class="bg-vista-black">Interest: Buy Property</option>
+                            <option class="bg-vista-black">Interest: Sell Property</option>
+                            <option class="bg-vista-black">Interest: Commercial Leasing</option>
+                            <option class="bg-vista-black">Interest: Valuation Service</option>
+                        </select>
+                    </div>
+
+                    <div class="relative">
+                        <textarea rows="4" class="peer w-full bg-transparent border-b border-gray-700 py-2 text-white focus:outline-none focus:border-vista-gold transition placeholder-transparent" placeholder="Message" id="message"></textarea>
+                        <label for="message" class="absolute left-0 -top-3.5 text-xs text-gray-500 transition-all peer-placeholder-shown:top-2 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-500 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-vista-gold">Specific Requirements</label>
+                    </div>
+
+                    <div class="pt-6">
+                        <button class="bg-vista-gold text-black px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-white transition duration-300 w-full md:w-auto">
+                            Request Callback
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="h-[500px] bg-fixed bg-center bg-cover" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000');">
+        <div class="h-full w-full bg-black/60 flex items-center justify-center">
+            <div class="text-center border border-white/30 p-12 backdrop-blur-sm">
+                <h2 class="font-serif text-4xl text-white mb-2">The Glass House</h2>
+                <p class="text-vista-gold text-xs uppercase tracking-widest">Our Corporate Headquarters</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-vista-black">
+        <div class="max-w-[1200px] mx-auto text-center">
+            <h2 class="font-serif text-3xl text-white mb-16">Visit Protocol</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border border-white/5 hover:border-vista-gold transition group">
+                    <span class="text-3xl font-serif text-gray-600 group-hover:text-vista-gold mb-4 block">01</span>
+                    <h4 class="text-white font-serif text-lg mb-2">Appointment Only</h4>
+                    <p class="text-gray-500 text-xs">To ensure privacy for all our clients, we do not accept walk-ins.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-vista-gold transition group">
+                    <span class="text-3xl font-serif text-gray-600 group-hover:text-vista-gold mb-4 block">02</span>
+                    <h4 class="text-white font-serif text-lg mb-2">Security Clearance</h4>
+                    <p class="text-gray-500 text-xs">Please present a valid ID at the reception. Your data remains confidential.</p>
+                </div>
+                <div class="p-8 border border-white/5 hover:border-vista-gold transition group">
+                    <span class="text-3xl font-serif text-gray-600 group-hover:text-vista-gold mb-4 block">03</span>
+                    <h4 class="text-white font-serif text-lg mb-2">Private Parking</h4>
+                    <p class="text-gray-500 text-xs">Reserved basement parking is available for confirmed appointments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-vista-dark border-y border-white/5">
+        <div class="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <p class="text-gray-500 text-xs uppercase tracking-widest">Banking Partners</p>
+            <div class="flex gap-12 opacity-40 grayscale hover:grayscale-0 transition duration-700">
+                <span class="text-2xl font-serif text-white">HSBC</span>
+                <span class="text-2xl font-serif text-white">SCB</span>
+                <span class="text-2xl font-serif text-white">CITY BANK</span>
+                <span class="text-2xl font-serif text-white">BRAC</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-vista-black">
+        <div class="max-w-[1000px] mx-auto flex flex-col md:flex-row items-center justify-between gap-12 border border-white/10 p-12">
+            <div>
+                <h3 class="font-serif text-2xl text-white mb-2">Join the Elite</h3>
+                <p class="text-gray-400 text-sm">We are looking for experienced Wealth Managers and Real Estate Consultants.</p>
+            </div>
+            <a href="#" class="text-vista-gold text-xs font-bold uppercase tracking-widest border-b border-vista-gold pb-1 hover:text-white hover:border-white transition">View Positions</a>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-vista-dark">
+        <div class="max-w-[600px] mx-auto text-center">
+            <i class="fa-regular fa-envelope text-3xl text-vista-gold mb-6"></i>
+            <h2 class="font-serif text-3xl text-white mb-4">Market Intelligence</h2>
+            <p class="text-gray-500 text-sm mb-8">Subscribe to our quarterly report on Dhaka's luxury real estate trends.</p>
+            <div class="flex">
+                <input type="email" placeholder="Corporate Email Address" class="w-full bg-black/30 border border-white/10 border-r-0 p-4 text-white focus:outline-none focus:bg-black/50">
+                <button class="bg-vista-gold text-black px-8 font-bold uppercase tracking-widest text-xs hover:bg-white transition">Join</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6 bg-vista-black">
+        <div class="flex justify-center gap-10">
+            <a href="#" class="text-gray-600 hover:text-vista-gold text-xl transition"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="text-gray-600 hover:text-vista-gold text-xl transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="text-gray-600 hover:text-vista-gold text-xl transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-600 hover:text-vista-gold text-xl transition"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-10 border-t border-white/10">
+        <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-4 gap-16">
+            <div>
+                <span class="font-serif text-2xl tracking-[0.2em] block mb-6">VISTA</span>
+                <p class="text-gray-500 text-xs leading-loose">
+                    Redefining luxury real estate in Bangladesh. We connect exceptional people with exceptional properties.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Collection</h4>
+                <ul class="space-y-4 text-xs text-gray-400 uppercase tracking-widest">
+                    <li><a href="collection.html" class="hover:text-white transition">Buy Apartment</a></li>
+                    <li><a href="penthouse.html" class="hover:text-white transition">Buy Penthouse</a></li>
+                    <li><a href="commercial.html" class="hover:text-white transition">Office Space</a></li>
+                    <li><a href="land.html" class="hover:text-white transition">Land Plots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Company</h4>
+                <ul class="space-y-4 text-xs text-gray-400 uppercase tracking-widest">
+                    <li><a href="advisory.html" class="hover:text-white transition">Our Story</a></li>
+                    <li><a href="contact.html" class="text-white transition">Careers</a></li>
+                    <li><a href="contact.html" class="hover:text-white transition">Press & Media</a></li>
+                    <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-serif text-sm text-vista-gold mb-6">Concierge</h4>
+                <p class="text-gray-400 text-xs mb-2">Gulshan Avenue, Dhaka 1212</p>
+                <p class="text-white text-lg font-serif mb-2">+880 1711 000 000</p>
+                <p class="text-gray-500 text-xs">info@vistabd.com</p>
+            </div>
+        </div>
+        <div class="max-w-[1400px] mx-auto px-6 mt-20 pt-8 border-t border-white/5 flex justify-between items-center text-[10px] text-gray-600 uppercase tracking-widest">
+            <p>&copy; 2026 Vista Properties. All rights reserved.</p>
+            <p>Designed for Excellence.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
